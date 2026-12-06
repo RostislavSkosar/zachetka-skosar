@@ -19,11 +19,7 @@ Android-приложение упаковывает интерфейс и дан
 3. HTML-интерфейс и данные добавлены в ресурсы приложения для офлайн-работы
 4. собран Debug APK
 
-## Сборка
-
-Установите Android SDK Platform 35 и JDK 17, затем выполните в PowerShell `.\gradlew.bat assembleDebug`. Готовый APK появится в `app\build\outputs\apk\debug\app-debug.apk`. Минимальная версия Android — 8.0 (API 26). Проект также можно открыть в Android Studio.
-
-Для установки на Android скачайте [Zachetka-debug.apk](./Zachetka-debug.apk).
+## Примечания
 
 Локальное состояние WebView хранится на устройстве; резервное копирование приложения отключено.
 
