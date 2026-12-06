@@ -1,0 +1,13 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+evidence/
+zachetka_data_0_3/
+show_android_evidence.ps1
+/Zachetka.html
+/Zachetka_Report.docx
+/Zachetka_Presentation.pptx
+/otchet_dlya_prezentatsii.md
+~$*
