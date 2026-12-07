@@ -1,4 +1,5 @@
 <resources>
     <string name="app_name">Зачётка</string>
     <string name="no_browser_available">Не удалось открыть ссылку: браузер не найден</string>
+    <string name="no_file_picker_available">Не удалось открыть выбор файлов</string>
 </resources>
